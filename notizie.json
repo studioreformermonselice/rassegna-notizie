@@ -1,13 +1,49 @@
 {
-  "aggiornato": "2026-11-27T06:00:00Z",
-  "note": "Aggiornato da Biscardi (agente Rassegna news). Giro del 27/11/2026, finestra dal 24/11. Pubblicata 1 notizia (Sonno & Recupero); gli altri settori senza novita utili. Giornate mondiali: nessuna confermata legata ai pilastri nei prossimi 14 giorni. Nessuna segnalazione 'Segnala:'. Scartate 27/11: Aggiustamenti posturali su superficie rigida e schiuma, 44 uomini sani giovani e anziani (laboratorio con perturbazioni, poco replicabile nello studio, voto 2) | Pilates e sclerosi multipla (popolazione non mia) | Pilates e fatica con terapia cognitivo-comportamentale (popolazione clinica) | Pilates e dismenorrea con TENS (dispositivo elettrico, fuori pilastri) | Musica Rock e Cinema: nessuna notizia verificata da fonte primaria.",
+  "aggiornato": "2026-11-30T06:00:00Z",
+  "note": "Aggiornato da Biscardi (agente Rassegna news). Giro del 30/11/2026, finestra dal 26/11. Pubblicate 2 notizie (Pilates & Movimento, Equilibrio & Longevita); gli altri settori senza novita utili. Giornate mondiali: nessuna confermata legata ai pilastri nei prossimi 14 giorni. Nessuna segnalazione 'Segnala:'. Scartate 30/11: Stato di attivita fisica e osteoporosi, UK Biobank (esito clinico, solo associazione, voto 2) | Attivita fisica e ritmi circadiani in lavoratori notturni (gruppo professionale, popolazione non mia) | Pilates e muscoli addominali in praticanti principianti e avanzati (tipo di Pilates non specificato, risultato non indipendente dall'eta, voto 2) | Pilates in menopausa, studio qualitativo su 10 donne turche (tipo di Pilates non specificato) | Esercizio acuto e equilibrio in anziani con storia di cadute (laboratorio, voto 2) | Sonno e attivita fisica negli anziani, articolo di impostazione teorica (non uno studio, voto 2) | Daoyin per anziani a rischio cadute (popolazione non mia) | Cinema e Musica Rock: nessuna notizia verificata da fonte primaria.",
   "giornate": [],
   "articolo_suggerito": {
-    "news_id": "2026-11-18-metabolismo-sonno-insufficiente-ritmi-circadiani-revisione",
-    "articolo_url": "https://www.mirkoboaretto.it/articoli/articolo-47-orologio-energetico-cronobiologia.html",
-    "motivo": "La revisione su orari di luce, sonno e movimento si lega all'articolo sull'orologio del Daoyin e la cronobiologia."
+    "news_id": "2026-11-30-pilates-fascia-catena-posteriore-flessibilita-metaanalisi",
+    "articolo_url": "https://www.mirkoboaretto.it/articoli/articolo-02-linee-miofasciali.html",
+    "motivo": "La revisione sulla catena miofasciale posteriore si lega all'articolo sulle catene miofasciali."
   },
   "items": [
+    {
+      "id": "2026-11-30-pilates-fascia-catena-posteriore-flessibilita-metaanalisi",
+      "settore": "Pilates & Movimento",
+      "titolo": "Stiramento, foam rolling e tecniche manuali sulla catena miofasciale posteriore: effetti sulla flessibilita a distanza",
+      "url": "https://doi.org/10.3389/fphys.2026.1981478",
+      "fonte": "Frontiers in Physiology (PubMed 43105410)",
+      "data": "2026-11-28",
+      "aggiunta": "2026-11-30",
+      "livello": "primaria",
+      "tipo_fonte": "Revisione sistematica con meta-analisi di 18 studi controllati su adulti sani",
+      "sintesi": "Lavorare con foam rolling, stiramento o tecniche manuali su una parte della catena posteriore aumenta nell'immediato la flessibilita anche in zone lontane della stessa catena. Gli effetti a lungo termine sono ancora poco studiati.",
+      "perche": "Spunto per Mini Class ed email: conferma l'idea di lavorare sul corpo come rete (fasce) e non per singoli segmenti, prima di un esercizio sul Reformer.",
+      "pilastro": "Nutrimento Miofasciale",
+      "voto_biscardi": 4,
+      "voto_motivo": "Si lega direttamente al lavoro miofasciale dello studio ed e spendibile in una Mini Class.",
+      "cautela": "Effetto acuto (a breve termine); solo 3 studi a lungo termine con risultati ambigui; pochi studi, generalizzabilita limitata.",
+      "verifica": "Record PubMed 43105410 e DOI 10.3389/fphys.2026.1981478 aperti: titolo, data (28/11/2026), disegno e risultati controllati."
+    },
+    {
+      "id": "2026-11-30-equilibrio-taichi-baduanjin-funzione-fisica-anziani-metaanalisi-rete",
+      "settore": "Equilibrio & Longevità",
+      "titolo": "Tai Chi, Baduanjin, Yijinjing e Wuqinxi e funzione fisica negli adulti anziani",
+      "url": "https://doi.org/10.3389/fpubh.2026.1944360",
+      "fonte": "Frontiers in Public Health (PubMed 43105238)",
+      "data": "2026-11-28",
+      "aggiunta": "2026-11-30",
+      "livello": "primaria",
+      "tipo_fonte": "Meta-analisi in rete di 20 studi randomizzati (1746 adulti anziani)",
+      "sintesi": "Tra le quattro pratiche cinesi, solo il Tai Chi migliora in modo significativo la mobilita misurata con il Timed Up and Go rispetto al controllo. Per Baduanjin, Yijinjing e Wuqinxi non emergono differenze significative.",
+      "perche": "Spunto per Mini Class ed email: le pratiche cinesi del movimento come complemento alle sessioni, con onesta sui limiti dell'evidenza.",
+      "pilastro": "Stimolazione Neurale",
+      "voto_biscardi": 3,
+      "voto_motivo": "Pratica in parola d'oro e popolazione compatibile, ma i risultati sono modesti e la certezza delle prove e bassa.",
+      "cautela": "Certezza delle prove da bassa a molto bassa per forza e equilibrio; le classifiche tra pratiche sono solo ipotesi; non e una prescrizione.",
+      "verifica": "Record PubMed 43105238 e DOI 10.3389/fpubh.2026.1944360 aperti: titolo, data (28/11/2026), disegno e risultati controllati."
+    },
     {
       "id": "2026-11-18-metabolismo-esercizio-mattina-sera-metaanalisi",
       "settore": "Dimagrimento & Metabolismo",
