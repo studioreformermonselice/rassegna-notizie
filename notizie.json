@@ -1,13 +1,49 @@
 {
- "aggiornato": "2026-12-02T06:00:00Z",
- "note": "Aggiornato da Biscardi (agente Rassegna news). Giro del 02/12/2026, finestra dal 29/11. Pubblicata 1 notizia (Equilibrio & Longevita); gli altri settori senza novita utili. Giornate mondiali: nessuna confermata legata ai pilastri nei prossimi 14 giorni. Nessuna segnalazione 'Segnala:'. Scartate 02/12: Mattina o sera per l'esercizio, meta-analisi con pazienti diabetici e ipertesi, differenze quasi tutte non significative (popolazione mista, evidenza debole, voto 2) | Respirazione lenta, HRV e interoception, 109 adulti (esercizio da fare a casa da soli, evidenza solo aneddotica, voto 2) | Sonno e attivita fisica negli anziani, articolo di impostazione teorica (non uno studio, voto 2) | Pilates e muscoli addominali in praticanti principianti e avanzati (tipo di Pilates non specificato, risultato non indipendente dall'eta, voto 2) | Altri studi su Pilates e pratiche mente-corpo in pazienti (sclerosi multipla, tumore, Parkinson, fibromialgia: popolazione non mia) | Cinema e Musica Rock: nessuna notizia verificata da fonte primaria.",
+ "aggiornato": "2026-12-04T06:00:00Z",
+ "note": "Aggiornato da Biscardi (agente Rassegna news). Giro del 04/12/2026, finestra dal 01/12. Pubblicate 2 notizie (Pilates & Movimento, Sonno & Recupero); Equilibrio & Longevita gia a 2 questa settimana; gli altri settori senza novita utili. Giornate mondiali: nessuna confermata legata ai pilastri nei prossimi 14 giorni. Nessuna segnalazione 'Segnala:'. Scartate 04/12: Pilates e terapia cognitivo-funzionale in donne con lombalgia cronica (popolazione clinica) | Pilates in sclerosi multipla, fibromialgia, tumore al seno (popolazione non mia) | Rinforzo dei muscoli del piede in over 65 a rischio caduta, RCT 1 anno (popolazione a rischio, settore Equilibrio gia pieno) | Funzione visiva e ritmi di riposo-attivita in over 79 (nessun esercizio, popolazione non mia) | Digiuno 16:8 contro 5:2 (fuori pilastri) | Tai Chi in ernia del disco, artrosi sarcopenica, Parkinson (popolazione non mia) | Cinema e Musica Rock: nessuna notizia verificata da fonte primaria.",
  "giornate": [],
  "articolo_suggerito": {
-  "news_id": "2026-12-02-equilibrio-ritmi-circadiani-stabilita-posturale-adulti",
-  "articolo_url": "https://www.mirkoboaretto.it/articoli/articolo-47-orologio-energetico-cronobiologia.html",
-  "motivo": "La notizia lega ritmo sonno-veglia e controllo dell'equilibrio, in linea con l'articolo sull'orologio del Daoyin e la cronobiologia."
+  "news_id": "2026-12-04-pilates-miofasciale-iliopsoas-adulti-senior-rct",
+  "articolo_url": "https://www.mirkoboaretto.it/articoli/articolo-07-psoas-anatomia-accorciamento-reformer.html",
+  "motivo": "La notizia riguarda il lavoro miofasciale sull'ileopsoas negli over 65; l'articolo spiega perche il psoas accorciato non si risolve tirandolo di piu."
  },
  "items": [
+  {
+   "id": "2026-12-04-pilates-miofasciale-iliopsoas-adulti-senior-rct",
+   "settore": "Pilates & Movimento",
+   "titolo": "Otto settimane di lavoro miofasciale sull'ileopsoas e passo piu leggero negli over 65",
+   "url": "https://doi.org/10.1371/journal.pone.0362606",
+   "fonte": "PLOS One (PubMed 43118166)",
+   "data": "2026-12-01",
+   "aggiunta": "2026-12-04",
+   "livello": "primaria",
+   "tipo_fonte": "Studio randomizzato controllato su 30 adulti senior (eta media circa 69 anni) con ileopsoas teso, 16 sedute in 8 settimane contro nessun intervento",
+   "sintesi": "Il gruppo che ha ricevuto lavoro miofasciale sull'ileopsoas ha mostrato un'estensibilita dell'anca molto migliore (test di Thomas) e forze di appoggio del piede in cammino modificate rispetto ai controlli. Gli autori precisano che il significato funzionale nel lungo periodo resta da dimostrare.",
+   "perche": "Spunto per Mini Class ed email: aprire l'anca e lavorare sulla fascia dell'ileopsoas cambia il modo di appoggiare il piede camminando; si lega all'articolo sul psoas.",
+   "pilastro": "Nutrimento Miofasciale",
+   "voto_biscardi": 3,
+   "voto_motivo": "Pratica miofasciale su senior attivi di comunita, utile da raccontare, ma campione piccolo e nessun gruppo di confronto attivo.",
+   "cautela": "Studio piccolo (30 persone), controllo senza intervento, misure di laboratorio sul cammino: non prova effetti su equilibrio o cadute. Non e una prescrizione.",
+   "verifica": "Record PubMed 43118166 e DOI 10.1371/journal.pone.0362606 (Crossref) aperti; testo completo PMC13823021: titolo, data (01/12/2026), disegno, eta (68-69 anni) e risultati controllati."
+  },
+  {
+   "id": "2026-12-04-recupero-foam-rolling-eta-danno-muscolare-crossover",
+   "settore": "Sonno & Recupero",
+   "titolo": "Foam rolling dopo sforzo intenso: recupero percepito migliore a 20-30 e a 40-55 anni",
+   "url": "https://doi.org/10.1249/mss.0000000000004109",
+   "fonte": "Medicine & Science in Sports & Exercise (PubMed 42606150)",
+   "data": "2026-12-01",
+   "aggiunta": "2026-12-04",
+   "livello": "primaria",
+   "tipo_fonte": "Studio crossover randomizzato su 32 uomini attivi (20-30 e 40-55 anni) dopo un protocollo eccentrico massimale",
+   "sintesi": "Dopo uno sforzo muscolare intenso, il foam rolling standardizzato ha ridotto il dolore percepito e i marcatori ematici di danno muscolare in entrambe le fasce di eta. Il miglioramento percepito non e andato di pari passo con l'ammorbidimento misurato del tessuto.",
+   "perche": "Spunto per Mini Class ed email: il rullo come strumento di recupero attivo funziona a ogni eta, ma il beneficio e soprattutto di sensazione di recupero.",
+   "pilastro": "Recupero Attivo & Rigenerazione",
+   "voto_biscardi": 3,
+   "voto_motivo": "Lega lavoro miofasciale e recupero in adulti attivi, messaggio semplice per le Mini Class.",
+   "cautela": "Solo 32 uomini attivi, protocollo di sforzo estremo non rappresentativo delle sedute dello studio, nessuna donna ne over 55: non e una prescrizione.",
+   "verifica": "Record PubMed 42606150 e DOI 10.1249/mss.0000000000004109 (Crossref) aperti: titolo, autori, disegno e risultati controllati; online 17/08/2026, fascicolo dicembre 2026."
+  },
   {
    "id": "2026-12-02-equilibrio-ritmi-circadiani-stabilita-posturale-adulti",
    "settore": "Equilibrio & Longevità",
