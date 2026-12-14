@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-11T06:00:00Z",
- "note": "Aggiornato da Biscardi (agente Rassegna news). Giro del 11/12/2026, finestra dal 08/12. Nessuna notizia nuova pubblicata: PubMed raggiungibile, nessuna segnalazione Segnala. Scartate: Pilates e gravidanza (Medicine) | popolazione non mia; Pilates e terapia ormonale tumore al seno (Breast J) | popolazione non mia; Pilates nella sclerosi multipla (Mult Scler Relat Disord) | popolazione non mia; Baduanjin in obesita (Front Med) | patologia, popolazione non mia; Tai Chi e ansia in anziani cinesi (Front Psychol) | voto sotto 3, evidenza debole; Allenamento vestibolare in donne anziane (Eur Rev Aging Phys Act) | fuori finestra (settembre). Giornate mondiali: nessuna confermata legata ai pilastri.",
+ "aggiornato": "2026-12-14T05:53:39Z",
+ "note": "Aggiornato da Biscardi (agente Rassegna news). Giro del 14/12/2026, finestra dal 10/12. PubMed raggiungibile, nessuna segnalazione Segnala. Giornate mondiali: nessuna confermata legata ai pilastri. Scartate: Tempo dell'esercizio in sovrappeso e obesita (Int J Obes, meta-analisi) | popolazione non mia, esito non conclusivo | Esercizi di fisioterapia e igiene del sonno in pazienti (Musculoskelet Sci Pract) | popolazione non mia",
  "giornate": [],
  "articolo_suggerito": {
   "news_id": "2026-12-04-pilates-miofasciale-iliopsoas-adulti-senior-rct",
@@ -8,6 +8,24 @@
   "motivo": "La notizia riguarda il lavoro miofasciale sull'ileopsoas negli over 65; l'articolo spiega perche il psoas accorciato non si risolve tirandolo di piu."
  },
  "items": [
+  {
+   "id": "2026-12-14-equilibrio-fatica-polpacci-propriocezione-caviglia-giovani",
+   "settore": "Equilibrio & Longevità",
+   "titolo": "Fatica dei polpacci: peggiora il senso di posizione della caviglia e l'equilibrio da fermi",
+   "url": "https://doi.org/10.1123/jab.2026-0179",
+   "fonte": "Journal of Applied Biomechanics (PubMed 43179918)",
+   "data": "2026-12-12",
+   "aggiunta": "2026-12-14",
+   "livello": "primaria",
+   "tipo_fonte": "Studio pre-post su 26 adulti sani, singolo gruppo",
+   "sintesi": "Dopo un protocollo che affatica i polpacci, in 26 adulti sani aumentano gli errori di senso del movimento e di posizione della caviglia e cresce l'oscillazione posturale. L'effetto e piu evidente a occhi chiusi.",
+   "perche": "Spunto per le Mini Class: la propriocezione della caviglia lavora meglio con polpacci non affaticati e allenare l'equilibrio a occhi chiusi mette alla prova il sistema nervoso.",
+   "pilastro": "Stimolazione Neurale",
+   "voto_biscardi": 3,
+   "voto_motivo": "Utile come spunto sulla propriocezione, ma e uno studio piccolo su giovani adulti sani.",
+   "cautela": "Studio pre-post senza gruppo di controllo, 26 giovani adulti sani: effetto della fatica, non di un esercizio. Non e uno studio su senior.",
+   "verifica": "Record PubMed 43179918 aperto il 14/12/2026: titolo, data (12/12/2026, ahead of print), disegno e DOI 10.1123/jab.2026-0179 controllati."
+  },
   {
    "id": "2026-12-04-pilates-miofasciale-iliopsoas-adulti-senior-rct",
    "settore": "Pilates & Movimento",
